@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yiğitin Oteli</title> 
+    <style>
+        body {
+            font-family: Arial, sans-serif ;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 1300px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        .logo-yeri {
+            background-color: #5b7bbd;
+            text-align: center;
+            padding: 15px;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            font-family: Verdana, sans-serif;
+        }
+        .header {
+            background-color: #0d2a67;
+            padding: 20px;
+            color: white;
+        }
+        .arama-yeri {
+            text-align: center;
+        }
+        .arama-yeri input {
+            padding: 10px;
+            margin: 5px;
+            border: none;
+            border-radius: 3px;
+        }
+        .arama-yeri button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            vertical-align: middle;
+        }
+        .reklam {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .reklam p {
+            margin: 5px 0;
+        }
+        .ana-sayfa {
+            padding: 20px;
+        }
+        .ana-sayfa h2 {
+            color: #333;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            font-weight: normal; 
+            font-size: 24px;
+        }
+        .sira {
+            font-size: 0;
+        }
+
+        .otel-ilan {
+            width: 290px; 
+            display: inline-block;
+            vertical-align: top;
+            margin: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            font-size: 14px;
+        }
+        .otel-ilan img {
+            width: 100%;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+        }
+        .otel-ilan .ilan-acıklama {
+            padding: 10px;
+        }
+        .otel-ilan h3 {
+            font-size: 18px;
+            font-weight: bold;
+        }     
+        .otel-ilan .yer {
+            font-size: 12px;
+            color: #777;
+            margin-bottom: 10px;
+        }
+        .otel-ilan .acıklama {
+            font-size: 13px;
+            height: 60px;
+            overflow: hidden;
+        }
+        .otel-ilan .fiyat {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .otel-ilan .button {
+            display: block;
+            text-align: center;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 3px;
+        }
+        .sehir-ilan {
+            width: 290px;
+            display: inline-block;
+            vertical-align: top;
+            margin: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            font-size: 14px;
+            text-align: center;
+        }
+        .sehir-ilan img {
+            width: 100%;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+        }
+        .sehir-ilan h3 {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .sehir-ilan p {
+            margin: 5px 0;
+            color: #555;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+        }
+        .columns {
+            font-size: 0;
+            text-align: center;
+        }
+        .col {
+            width: 400px;
+            display: inline-block;
+            vertical-align: top;
+            margin: 10px;
+            font-size: 14px;
+            text-align: left;
+        }
+        .col h3 {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .col h4 {
+            font-size: 16px;
+            color: #ccc;
+        }
+        .col p {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #aaa;
+        }
+        .col .link {
+            color: #aaa;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 5px;
+        }     
+        .copyright {
+            text-align: center;
+            color: #888;
+            font-size: 12px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #555;
+        }  
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-yeri">
+            <a href= "index.html" style="text-decoration: none;">yigitinoteli.com</a>
+        </div>
+        <div class="header">
+            <div class="arama-yeri">
+                <input type="text" placeholder="gidilecek yer">
+                <input type="text" placeholder="giriş/çıkış tarih seçin">
+                <input type="text" placeholder="misafirler ve odalar">
+                <button>ARA</button>
+            </div>
+            <div class="reklam">
+                <p><strong>Bir sonraki konaklamanızda 50% oranına kadar kazanın</strong></p>
+                <p>100'den fazla siteden otel fiyatlarını karşılaştırıyoruz</p>
+            </div>
+        </div>
+        <div class="ana-sayfa"> 
+            <h2>Tarihleri yaklaşan otel fırsatları</h2>
+            <div class="sira">
+                <div class="otel-ilan">
+                    <img src="indir (2).jpeg" alt="Otel Resmi">
+                    <div class="ilan-acıklama">
+                        <h3>The Grand Luxe Hotel</h3>
+                        <p class="location">New York</p>
+                        <p class="description">Marketin kalbinde, muhteşem şehir manzarası ve dünya standartlarında olanaklarla lüksün tadını çıkarın.</p>
+                        <p class="price">gecelik ₺2.015</p>
+                        <a href="#" class="button">fırsatı görün</a>
+                    </div>
+                </div>
+                <div class="otel-ilan">
+                    <img src="indir (3).jpeg" width="290" height="193" alt="Otel Resmi">
+                    <div class="ilan-acıklama">
+                        <h3>OceanView Beach Resort</h3>
+                        <p class="location">Miami</p>
+                        <p class="description">Palmiye ağaçlarının gölgesinde, sahilin hemen yanı başındaki havuzumuzun keyfini çıkarın.</p>
+                        <p class="price">gecelik ₺70.871</p>
+                        <a href="#" class="button">fırsatı görün</a>
+                    </div>
+                </div>
+                <div class="otel-ilan">
+                    <img src="indir (5).jpeg" alt="Otel Resmi">
+                    <div class="ilan-acıklama">
+                        <h3>Mountain View Lodge</h3>
+                        <p class="location">Los Angeles</p>
+                        <p class="description">Hafta sonu maceraları, kayak ve açık hava maceraları için mükemmel, rahat dağ evi.</p>
+                        <p class="price">gecelik ₺3.212</p>
+                        <a href="#" class="button">fırsatı görün</a>
+                    </div>
+                </div>
+                <div class="otel-ilan">
+                    <img src="indir (4).jpeg" alt="Otel Resmi">
+                    <div class="ilan-acıklama">
+                        <h3>Boutique Downtown Hotel</h3>
+                        <p class="location">San Francisco</p>
+                        <p class="description">Modern ve şık tasarım. Şehrin kalbinde, eşsiz dizaynı ve kişiselleştirilmiş servisiyle...</p>
+                        <p class="price">gecelik ₺6.890</p>
+                        <a href="#" class="button">fırsatı görün</a>
+                    </div>
+                </div>
+            </div> <h2>Popüler şehirler</h2>
+            <div class="sira">
+                <div class="sehir-ilan">
+                    <img src="indir (6).jpeg" alt="Şehir Resmi">
+                    <h3>İstanbul</h3>
+                    <p>8.743 Otel</p>
+                    <p>Ort: ₺5.933</p>
+                </div>
+                <div class="sehir-ilan">
+                    <img src="indir (7).jpeg" alt="Şehir Resmi">
+                    <h3>Antalya</h3>
+                    <p>2.313 Otel</p>
+                    <p>Ort: ₺4.592</p>
+                </div>
+                <div class="sehir-ilan">
+                    <img src="angras.png" alt="Şehir Resmi">
+                    <h3>Ankara</h3>
+                    <p>811 Otel</p>
+                    <p>Ort: ₺5.525</p>
+                </div>
+                <div class="sehir-ilan">
+                    <img src="indir (7).jpeg" alt="Şehir Resmi">
+                    <h3>Sapanca</h3>
+                    <p>264 Otel</p>
+                    <p>Ort: ₺11.208</p>
+                </div>
+            </div> </div> <div class="footer">
+            <div class="columns">
+                <div class="col">
+                    <h3>yigitinoteli.com</h3>
+                    <p>Dünya çapında unutulmaz konaklamalar için güvenilir ortağınız.</p>
+                </div>               
+                <div class="col">
+                    <h4>Şirketimiz</h4>
+                    <a href="hakkinda.html" class="link">Hakkımızda</a>
+                    <a href="kariyer.html" class="link">Kariyerimiz</a>
+                </div>     
+                <div class="col">
+                    <h4>İletişim</h4>
+                    <p>telefon: 551 061 52 16</p>
+                    <p>e-posta: 732yigityilmaz11a@gmail.com</p>
+                </div>
+            </div>
+            <p class="copyright">
+                © 2025 yigitinoteli. Bütün haklar alınmıştır.
+            </p>
+        </div>
+    </div> </body>
+</html>
